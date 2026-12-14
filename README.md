@@ -1,4 +1,4 @@
-# VLM_EncoderDecoder_Florence2
+# VLM_EncDec_Florence2
 
 **Florence-2 Base / Large fine-tuned on synthetic VQA - tensor test and convergence (PAI-SG VLM/VLA Wave 1)**
 
